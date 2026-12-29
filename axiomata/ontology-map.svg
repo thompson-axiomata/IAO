@@ -20,42 +20,42 @@
 <text x="46.0" y="676.0" font-size="18" fill="#008881" font-weight="700">Parts and symbols</text>
 <text x="46.0" y="699.0" font-size="13" fill="#4c5d69" font-weight="400">What documents and data are</text>
 <text x="46.0" y="717.0" font-size="13" fill="#4c5d69" font-weight="400">made of</text>
-<path d="M1175.0 662.0L1175.0 580.2Q1175.0 571.2 1175.0 562.2L1175.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
-<path d="M1175.0 662.0L1175.0 580.2Q1175.0 571.2 1175.0 562.2L1175.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
-<path d="M433.0 429.0L433.0 377.5Q433.0 368.5 442.0 368.5L764.0 368.5Q773.0 368.5 773.0 359.5L773.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
-<path d="M433.0 429.0L433.0 377.5Q433.0 368.5 442.0 368.5L764.0 368.5Q773.0 368.5 773.0 359.5L773.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
-<path d="M1193.0 308.0L1193.0 359.5Q1193.0 368.5 1184.0 368.5L854.0 368.5Q845.0 368.5 845.0 359.5L845.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
-<path d="M1193.0 308.0L1193.0 359.5Q1193.0 368.5 1184.0 368.5L854.0 368.5Q845.0 368.5 845.0 359.5L845.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
-<path d="M1147.0 662.0L1147.0 640.8Q1147.0 631.8 1138.0 631.8L800.0 631.8Q791.0 631.8 791.0 622.8L791.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
-<path d="M1147.0 662.0L1147.0 640.8Q1147.0 631.8 1138.0 631.8L800.0 631.8Q791.0 631.8 791.0 622.8L791.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
-<path d="M469.0 429.0L469.0 407.8Q469.0 398.8 478.0 398.8L1148.0 398.8Q1157.0 398.8 1157.0 389.8L1157.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
-<path d="M469.0 429.0L469.0 407.8Q469.0 398.8 478.0 398.8L1148.0 398.8Q1157.0 398.8 1157.0 389.8L1157.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1147.0 662.0L1147.0 640.8Q1147.0 631.8 1138.0 631.8L452.0 631.8Q443.0 631.8 443.0 622.8L443.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1147.0 662.0L1147.0 640.8Q1147.0 631.8 1138.0 631.8L452.0 631.8Q443.0 631.8 443.0 622.8L443.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M791.0 429.0L791.0 347.2Q791.0 338.2 791.0 329.2L791.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M791.0 429.0L791.0 347.2Q791.0 338.2 791.0 329.2L791.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1157.0 308.0L1157.0 359.5Q1157.0 368.5 1148.0 368.5L836.0 368.5Q827.0 368.5 827.0 359.5L827.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1157.0 308.0L1157.0 359.5Q1157.0 368.5 1148.0 368.5L836.0 368.5Q827.0 368.5 827.0 359.5L827.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
 <path d="M1219.0 662.0L1219.0 610.5Q1219.0 601.5 1228.0 601.5L1514.0 601.5Q1523.0 601.5 1523.0 592.5L1523.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
 <path d="M1219.0 662.0L1219.0 610.5Q1219.0 601.5 1228.0 601.5L1514.0 601.5Q1523.0 601.5 1523.0 592.5L1523.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
-<path d="M809.0 429.0L809.0 347.2Q809.0 338.2 809.0 329.2L809.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
-<path d="M809.0 429.0L809.0 347.2Q809.0 338.2 809.0 329.2L809.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
-<path d="M1139.0 541.0L1139.0 592.5Q1139.0 601.5 1130.0 601.5L836.0 601.5Q827.0 601.5 827.0 592.5L827.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
-<path d="M1139.0 541.0L1139.0 592.5Q1139.0 601.5 1130.0 601.5L836.0 601.5Q827.0 601.5 827.0 592.5L827.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1175.0 662.0L1175.0 580.2Q1175.0 571.2 1175.0 562.2L1175.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 662.0L1175.0 580.2Q1175.0 571.2 1175.0 562.2L1175.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M835.0 429.0L835.0 407.8Q835.0 398.8 844.0 398.8L1184.0 398.8Q1193.0 398.8 1193.0 389.8L1193.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M835.0 429.0L835.0 407.8Q835.0 398.8 844.0 398.8L1184.0 398.8Q1193.0 398.8 1193.0 389.8L1193.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M451.0 662.0L451.0 580.2Q451.0 571.2 460.0 571.2L808.0 571.2Q817.0 571.2 817.0 580.2L817.0 662.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M451.0 662.0L451.0 580.2Q451.0 571.2 460.0 571.2L808.0 571.2Q817.0 571.2 817.0 580.2L817.0 662.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
 <path d="M1211.0 541.0L1211.0 622.8Q1211.0 631.8 1220.0 631.8L1550.0 631.8Q1559.0 631.8 1559.0 622.8L1559.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
 <path d="M1211.0 541.0L1211.0 622.8Q1211.0 631.8 1220.0 631.8L1550.0 631.8Q1559.0 631.8 1559.0 622.8L1559.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
-<rect x="1139.4" y="560.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
-<text x="1175.0" y="575.8" font-size="13" fill="#8a4315" text-anchor="middle">has part</text>
-<rect x="570.9" y="357.5" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
-<text x="603.0" y="373.0" font-size="13" fill="#8a4315" text-anchor="middle">denotes</text>
-<rect x="983.4" y="357.5" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
-<text x="1019.0" y="373.0" font-size="13" fill="#8a4315" text-anchor="middle">realizes</text>
-<rect x="933.4" y="620.8" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
-<text x="969.0" y="636.2" font-size="13" fill="#8a4315" text-anchor="middle">is about</text>
-<rect x="756.7" y="387.8" width="112.6" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
-<text x="813.0" y="403.2" font-size="13" fill="#8a4315" text-anchor="middle">is duration of</text>
-<rect x="1338.8" y="590.5" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
-<text x="1371.0" y="606.0" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
-<rect x="773.4" y="327.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
-<text x="809.0" y="342.8" font-size="13" fill="#8a4315" text-anchor="middle">is about</text>
-<rect x="947.4" y="590.5" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
-<text x="983.0" y="606.0" font-size="13" fill="#8a4315" text-anchor="middle">is about</text>
+<path d="M1139.0 541.0L1139.0 592.5Q1139.0 601.5 1130.0 601.5L818.0 601.5Q809.0 601.5 809.0 592.5L809.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1139.0 541.0L1139.0 592.5Q1139.0 601.5 1130.0 601.5L818.0 601.5Q809.0 601.5 809.0 592.5L809.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="759.4" y="620.8" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="795.0" y="636.2" font-size="13" fill="#8a4315" text-anchor="middle">has part</text>
+<rect x="758.9" y="327.2" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="791.0" y="342.8" font-size="13" fill="#8a4315" text-anchor="middle">denotes</text>
+<rect x="956.4" y="357.5" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="373.0" font-size="13" fill="#8a4315" text-anchor="middle">realizes</text>
+<rect x="1335.4" y="590.5" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1371.0" y="606.0" font-size="13" fill="#8a4315" text-anchor="middle">is about</text>
+<rect x="1142.8" y="560.2" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1175.0" y="575.8" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="957.7" y="387.8" width="112.6" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1014.0" y="403.2" font-size="13" fill="#8a4315" text-anchor="middle">is duration of</text>
+<rect x="598.4" y="560.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="634.0" y="575.8" font-size="13" fill="#8a4315" text-anchor="middle">has part</text>
 <rect x="1349.4" y="620.8" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
-<text x="1385.0" y="636.2" font-size="13" fill="#8a4315" text-anchor="middle">is about</text>
+<text x="1385.0" y="636.2" font-size="13" fill="#8a4315" text-anchor="middle">has part</text>
+<rect x="938.4" y="590.5" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="974.0" y="606.0" font-size="13" fill="#8a4315" text-anchor="middle">has part</text>
 <rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
 <text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Continuants</text>
 <text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">25</text>
@@ -68,53 +68,53 @@
 <text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >process</text>
 <text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >temporal region</text>
 <text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >process boundary</text>
-<rect x="325.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
-<text x="337.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Data entity</text>
-<text x="549.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">41</text>
-<text x="337.0" y="483.0" font-size="13.5" fill="#19242d" >data about an ontology part</text>
-<text x="337.0" y="504.0" font-size="13.5" fill="#19242d" >cartesian spatial coordinate dat…</text>
-<text x="337.0" y="525.0" font-size="13.5" fill="#19242d" >measurement datum</text>
 <rect x="691.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
-<text x="703.0" y="452.0" font-size="13" fill="#fff" font-weight="700">Directive information enti…</text>
-<text x="915.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">20</text>
-<text x="703.0" y="483.0" font-size="13.5" fill="#19242d" >plan specification</text>
-<text x="703.0" y="504.0" font-size="13.5" fill="#19242d" >source code module</text>
-<text x="703.0" y="525.0" font-size="13.5" fill="#19242d" >objective specification</text>
-<rect x="1057.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
-<text x="1069.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Textual entity</text>
-<text x="1281.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">33</text>
-<text x="1069.0" y="483.0" font-size="13.5" fill="#19242d" >table</text>
-<text x="1069.0" y="504.0" font-size="13.5" fill="#19242d" >citation</text>
-<text x="1069.0" y="525.0" font-size="13.5" fill="#19242d" >ethical approval textual entity</text>
+<text x="703.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Data entity</text>
+<text x="915.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">41</text>
+<text x="703.0" y="483.0" font-size="13.5" fill="#19242d" >data about an ontology part</text>
+<text x="703.0" y="504.0" font-size="13.5" fill="#19242d" >cartesian spatial coordinate dat…</text>
+<text x="703.0" y="525.0" font-size="13.5" fill="#19242d" >measurement datum</text>
 <rect x="1423.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1423.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
-<text x="1435.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Document</text>
-<text x="1647.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">8</text>
-<text x="1435.0" y="483.0" font-size="13.5" fill="#19242d" >source code repository</text>
-<text x="1435.0" y="504.0" font-size="13.5" fill="#19242d" >publication</text>
-<text x="1435.0" y="525.0" font-size="13.5" fill="#19242d" >report</text>
+<text x="1435.0" y="452.0" font-size="13" fill="#fff" font-weight="700">Directive information enti…</text>
+<text x="1647.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">20</text>
+<text x="1435.0" y="483.0" font-size="13.5" fill="#19242d" >plan specification</text>
+<text x="1435.0" y="504.0" font-size="13.5" fill="#19242d" >source code module</text>
+<text x="1435.0" y="525.0" font-size="13.5" fill="#19242d" >objective specification</text>
+<rect x="325.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="337.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Textual entity</text>
+<text x="549.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">33</text>
+<text x="337.0" y="483.0" font-size="13.5" fill="#19242d" >table</text>
+<text x="337.0" y="504.0" font-size="13.5" fill="#19242d" >citation</text>
+<text x="337.0" y="525.0" font-size="13.5" fill="#19242d" >ethical approval textual entity</text>
+<rect x="1057.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Document</text>
+<text x="1281.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">8</text>
+<text x="1069.0" y="483.0" font-size="13.5" fill="#19242d" >source code repository</text>
+<text x="1069.0" y="504.0" font-size="13.5" fill="#19242d" >publication</text>
+<text x="1069.0" y="525.0" font-size="13.5" fill="#19242d" >report</text>
 <rect x="1057.0" y="662.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 672.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
 <text x="1069.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Document part</text>
 <text x="1281.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">45</text>
 <text x="1069.0" y="716.0" font-size="13.5" fill="#19242d" >study limitations section</text>
 <text x="1069.0" y="737.0" font-size="13.5" fill="#19242d" >abstract</text>
 <text x="1069.0" y="758.0" font-size="13.5" fill="#19242d" >results section</text>
-<rect x="691.0" y="662.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 672.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
-<text x="703.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Figure</text>
-<text x="915.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">14</text>
-<text x="703.0" y="716.0" font-size="13.5" fill="#19242d" >diagram</text>
-<text x="703.0" y="737.0" font-size="13.5" fill="#19242d" >image</text>
-<rect x="325.0" y="662.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 672.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
-<text x="337.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Symbol</text>
-<text x="549.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">8</text>
-<text x="337.0" y="716.0" font-size="13.5" fill="#19242d" >centrally registered identifier…</text>
-<text x="337.0" y="737.0" font-size="13.5" fill="#19242d" >numeral</text>
-<text x="337.0" y="758.0" font-size="13.5" fill="#19242d" >lot number</text>
 <rect x="1423.0" y="662.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 672.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
-<text x="1435.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Identifier</text>
-<text x="1647.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">8</text>
-<text x="1435.0" y="716.0" font-size="13.5" fill="#19242d" >centrally registered identifier</text>
-<text x="1435.0" y="737.0" font-size="13.5" fill="#19242d" >postal code</text>
-<text x="1435.0" y="758.0" font-size="13.5" fill="#19242d" >personal name</text>
+<text x="1435.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Figure</text>
+<text x="1647.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">14</text>
+<text x="1435.0" y="716.0" font-size="13.5" fill="#19242d" >diagram</text>
+<text x="1435.0" y="737.0" font-size="13.5" fill="#19242d" >image</text>
+<rect x="691.0" y="662.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 672.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Symbol</text>
+<text x="915.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">8</text>
+<text x="703.0" y="716.0" font-size="13.5" fill="#19242d" >centrally registered identifier…</text>
+<text x="703.0" y="737.0" font-size="13.5" fill="#19242d" >numeral</text>
+<text x="703.0" y="758.0" font-size="13.5" fill="#19242d" >lot number</text>
+<rect x="325.0" y="662.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 672.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Identifier</text>
+<text x="549.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">8</text>
+<text x="337.0" y="716.0" font-size="13.5" fill="#19242d" >centrally registered identifier</text>
+<text x="337.0" y="737.0" font-size="13.5" fill="#19242d" >postal code</text>
+<text x="337.0" y="758.0" font-size="13.5" fill="#19242d" >personal name</text>
 <text x="46.0" y="832.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
 <path d="M156 828.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
 <text x="210.0" y="832.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
