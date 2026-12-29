@@ -1,3 +1,15 @@
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Information Artifact Ontology (IAO)
+
+[Explore in WebVOWL](https://webvowl.thompsonaxiomata.com/#iao-official) · [Atlas record](https://thompsonaxiomata.com/atlas/record/iao/) · [Learn](https://learn.thompsonaxiomata.com/) · [Ontology services](https://thompsonaxiomata.com/services/ontology-development)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Information Artifact Ontology (IAO) architecture: top level, information, parts and symbols"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
+
+This fork is maintained by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). The map and starter kit are independent additions. The ontology is the work of its original authors, whose README and license follow.
+
+---
+
 ## Information Artifact Ontology · Independent study guide
 
 [Explore Information Artifact Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#information-artifact-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/iao/) · [Publisher resource](https://github.com/information-artifact-ontology/IAO)
