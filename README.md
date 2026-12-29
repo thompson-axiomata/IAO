@@ -1,20 +1,12 @@
-## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Information Artifact Ontology (IAO)
-
-[Explore in WebVOWL](https://webvowl.thompsonaxiomata.com/#iao-official) · [Atlas record](https://thompsonaxiomata.com/atlas/record/iao/) · [Learn](https://learn.thompsonaxiomata.com/) · [Ontology services](https://thompsonaxiomata.com/services/ontology-development)
-
-<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Information Artifact Ontology (IAO) architecture: top level, information, parts and symbols"></a>
-
-**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
-
-This fork is maintained by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). The map and starter kit are independent additions. The ontology is the work of its original authors, whose README and license follow.
-
----
-
-## Information Artifact Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Information Artifact Ontology · Independent study guide
 
 [Explore Information Artifact Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#information-artifact-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/iao/) · [Publisher resource](https://github.com/information-artifact-ontology/IAO)
 
 v2026-03-30 · 2026-04-10 · IAO contributors. Main IAO OWL distribution. [Publisher download](https://raw.githubusercontent.com/information-artifact-ontology/IAO/v2026-03-30/iao.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Information Artifact Ontology (IAO) architecture: top level, information, parts and symbols"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/IAO/"><img src="https://raw.githubusercontent.com/thompson-axiomata/IAO/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Information Artifact Ontology, 32 of its best-connected classes"></a></p>
 
