@@ -8,6 +8,8 @@ The Information Artifact Ontology (IAO) is a new ontology of information entitie
 
 The IAO mailing-list is available at http://groups.google.com/group/information-ontology
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ### Files
 
 |Version|Filename|PURL Link|
